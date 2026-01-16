@@ -1,0 +1,72 @@
+1768464010: mosquitto version 2.0.22 starting
+1768464010: Config loaded from /mosquitto/config/mosquitto.conf.
+1768464010: Opening ipv4 listen socket on port 1883.
+1768464010: Opening ipv6 listen socket on port 1883.
+1768464010: Opening websockets listen socket on port 9001.
+1768464010: mosquitto version 2.0.22 running
+1768464082: New connection from 192.168.65.1:53673 on port 1883.
+1768464082: New client connected from 192.168.65.1:53673 as shopping-service-33cd2104-1808-4a4c-95ac-dc5e6b15f903 (p2, c1, k60).
+1768464188: New connection from 192.168.65.1:31525 on port 1883.
+1768464188: New client connected from 192.168.65.1:31525 as flutter_client_1768464188426 (p1, c1, k20).
+1768464204: New connection from 192.168.65.1:29506 on port 1883.
+1768464204: New client connected from 192.168.65.1:29506 as flutter_client_1768464202913 (p1, c1, k20).
+1768464518: Client shopping-service-33cd2104-1808-4a4c-95ac-dc5e6b15f903 disconnected.
+1768464801: New connection from 192.168.65.1:37371 on port 1883.
+1768464801: New client connected from 192.168.65.1:37371 as shopping-service-9e631af7-6414-4e90-aa2e-48e45cd0b26d (p2, c1, k60).
+1768467020: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768468821: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768471563: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768475433: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768482216: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768484942: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768492822: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768492975: Client flutter_client_1768464188426 closed its connection.
+1768494623: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768495228: Client shopping-service-9e631af7-6414-4e90-aa2e-48e45cd0b26d disconnected.
+1768495269: New connection from 192.168.65.1:17085 on port 1883.
+1768495269: New client connected from 192.168.65.1:17085 as shopping-service-ecd1cc4e-4bc2-41b7-bcfd-4a0f62dcdd7e (p2, c1, k60).
+1768495287: Client flutter_client_1768464202913 closed its connection.
+1768495417: New connection from 192.168.65.1:45368 on port 1883.
+1768495417: New client connected from 192.168.65.1:45368 as flutter_client_1768495417822 (p1, c1, k20).
+1768495732: Client flutter_client_1768495417822 closed its connection.
+1768496012: New connection from 192.168.65.1:37554 on port 1883.
+1768496012: New client connected from 192.168.65.1:37554 as flutter_client_1768496012139 (p1, c1, k20).
+1768496035: New connection from 192.168.65.1:35186 on port 1883.
+1768496035: New client connected from 192.168.65.1:35186 as flutter_client_1768496034505 (p1, c1, k20).
+1768496424: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768498225: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768499436: Client shopping-service-ecd1cc4e-4bc2-41b7-bcfd-4a0f62dcdd7e disconnected.
+1768499838: Client flutter_client_1768496012139 closed its connection.
+1768499868: Client flutter_client_1768496034505 closed its connection.
+1768499950: New connection from 192.168.65.1:49536 on port 1883.
+1768499950: New client connected from 192.168.65.1:49536 as shopping-service-c533c129-66c8-4e9d-ac90-988194da32bf (p2, c1, k60).
+1768499969: New connection from 192.168.65.1:40752 on port 1883.
+1768499969: New client connected from 192.168.65.1:40752 as flutter_client_1768499969210 (p1, c1, k20).
+1768500026: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768500060: New connection from 192.168.65.1:33671 on port 1883.
+1768500060: New client connected from 192.168.65.1:33671 as flutter_client_1768500060710 (p1, c1, k20).
+1768501827: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768503628: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768505429: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768507230: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768509031: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768510832: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768512633: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768514434: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768516235: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768518036: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768519837: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768521638: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768523439: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768525240: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768527041: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768528842: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768530643: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768532444: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768534245: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768536046: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768537847: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768539648: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768541449: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1768543209: Client shopping-service-c533c129-66c8-4e9d-ac90-988194da32bf disconnected.
+1768543250: Saving in-memory database to /mosquitto/data//mosquitto.db.

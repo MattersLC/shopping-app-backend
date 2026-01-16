@@ -1,0 +1,2 @@
+ALTER TABLE users DROP COLUMN user_name;
+ALTER TABLE users DROP COLUMN phone;

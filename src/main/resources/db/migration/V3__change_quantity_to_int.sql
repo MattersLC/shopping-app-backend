@@ -1,0 +1,1 @@
+ALTER TABLE list_items ALTER COLUMN quantity TYPE INTEGER USING (TRIM(quantity)::INTEGER);
